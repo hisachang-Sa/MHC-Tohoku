@@ -1,5 +1,5 @@
 const PREFIX='tohoku-card:'+self.registration.scope+':';
-const CACHE=PREFIX+'20261213-1';
+const CACHE=PREFIX+'20261213-gkp-order-1';
 const HOME=new URL('./index.html',self.registration.scope).href;
 const ITEMS=['./index.html','./manifest.webmanifest','./icon.png'].map(p=>new URL(p,self.registration.scope).href);
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ITEMS)).then(()=>self.skipWaiting())));
